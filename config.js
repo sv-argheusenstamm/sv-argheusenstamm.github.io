@@ -43,6 +43,29 @@ const websiteData = {
     // 2. NEUESTEN INFORMATIONEN (NEWS & SLIDER)
     news: [
          {
+            id: "Jeder hat Verantwortung in der Demokratie!",
+            date: "21. Oktober 2026",
+            title: "Jeder hat Verantwortung in der Demokratie!",
+            preview: `Heute wurde unserem ARG der Adolf-Reichwein-Preis für das Projekt „ARG im Diskurs / Internationaler Tag gegen Rassismus“ verliehen.`,
+            images: ["reischweintag-1.jpg", "reischweintag-1.2.jpg", "reischweintag-1.3.jpg", "reischweintag-1,4,],
+            text: `Heute wurde unserem ARG der Adolf-Reichwein-Preis für das Projekt „ARG im Diskurs / Internationaler Tag gegen Rassismus“ verliehen.
+
+Das Projekt betont die Bedeutung demokratischen Austauschs: Schüler*innen der neunten und zwölften Klassen haben in speziellen Vorträgen die Möglichkeit, kritische Fragen zu stellen und anschließend in ihrem Jahrgang darüber zu diskutieren.
+
+Wir durften außerdem Sabine Reichwein, die Tochter unseres Namensgebers Adolf Reichwein, kennenlernen. 
+
+Im Gespräch mit vielen Menschen aus der Gemeinde tauschten wir uns über Themen wie die Bedeutung von Jugend und Bildung, den Rechtsruck, historische Reflexion sowie politische Verantwortung aus.
+
+Sabine Reichwein appelliert an uns mit den Worten:
+„Jeder hat Verantwortung in der Demokratie!“
+Sie betont, dass man sich nicht auf der Demokratie ausruhen dürfe. 
+
+Ihr Motto:
+„Gemeinsam sind wir stark – gemeinsam gegen die AfD.“
+
+(Autoren/Autorinnen: Social Media Team)`
+        }
+    {
             id: "sitzung 2",
             date: "30. September 2026",
             title: "SR-Sitzung 30.09.",
